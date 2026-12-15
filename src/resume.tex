@@ -21,14 +21,11 @@
 % A4 paper size by default, use 'letterpaper' for US letter
 % !TEX program = lualatex
 
-\documentclass[11pt, a4paper]{awesome-cv}
+\documentclass[10pt, a4paper]{awesome-cv}
 
 % Configure page margins with geometry
-\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
-
-% Publications list uses \nobibliography from bibentry
-\usepackage[numbers]{natbib}
-\usepackage{bibentry}
+%\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\geometry{left=1.4cm, top=0.8cm, right=1.4cm, bottom=1cm, footskip=0.5cm}
 
 % Specify the location of the included fonts
 \fontdir[fonts/]
@@ -46,9 +43,6 @@
 % \definecolor{text}{HTML}{333333}
 % \definecolor{graytext}{HTML}{5D5D5D}
 % \definecolor{lighttext}{HTML}{999999}
-% \definecolor{futurepurple}{HTML}{8a00c2}
-\definecolor{futurepurple}{HTML}{ba68c8}
-% \definecolor{futuregreen}{HTML}{66bb6a}
 
 % Set false if you don't want to highlight section with awesome color
 \setbool{acvSectionColorHighlight}{false}
@@ -62,13 +56,13 @@
 %-------------------------------------------------------------------------------
 % Available options: circle|rectangle,edge/noedge,left/right
 % \photo[rectangle,edge,right]{./examples/profile}
-\name{Dr Pezhman}{Zarabadi}
-\position{Chief Data Engineer}
-\email{pezhman.zarabadipoor@fortescue.com}
-\linkedin{pezh-zarabadi}
-\github{ezpzbz}
-% \homepage{https://ezpzbz.github.io/automated-resume-build/resume.pdf}
-\location{Oxford, UK}
+\name{Mert}{Celikan}
+\position{Senior Data Engineer}
+\mobile{+44 7502 192071}
+\email{celikanmert@gmail.com}
+\linkedin{mert-celikan}
+\github{mertcelikan}
+\location{London, UK}
 %-------------------------------------------------------------------------------
 
 \begin{document}
@@ -81,7 +75,7 @@
 % Leave any of these blank if they are not needed
 \makecvfooter
 {\today}
-{Up-to-date version at \upshape\color{text}\url{https://ezpzbz.github.io/automated-cv/resume.pdf}}
+{Mert Celikan}
 {\thepage}
 
 %-------------------------------------------------------------------------------
@@ -90,13 +84,11 @@
 %-------------------------------------------------------------------------------
 \input{sections/summary.tex}
 \input{sections/experience-cde.tex}
-\medskip
-\vspace{1em}
 \input{sections/education.tex}
-\vspace{-1em}
-\input{sections/skills-pezh.tex}
-\input{sections/tech.tex}
-\medskip
+% \input{sections/skills-pezh.tex}
+% \input{sections/tech.tex}
+\input{sections/skills.tex}
+\input{sections/certifications.tex}
 
 %-------------------------------------------------------------------------------
 \end{document}
