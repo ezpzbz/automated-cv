@@ -16,7 +16,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '22'
       - name: Install dependencies
         run: npm ci
       - name: Run prettier checks
@@ -82,15 +82,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '22'
       - name: Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GIT_AUTHOR_NAME: ezpzbz
-          GIT_AUTHOR_EMAIL: pzarabadip@gmail.com
-          GIT_COMMITTER_NAME: ezpzbz
-          GIT_COMMITTER_EMAIL: pzarabadip@gmail.com
         run: |
           npx \
             -p @semantic-release/commit-analyzer \

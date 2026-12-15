@@ -1,6 +1,6 @@
 {
   "branches": ["main"],
-  "repositoryUrl": "https://github.com/ezpzbz/automated-cv.git",
+  "repositoryUrl": "https://github.com/mertcelikan/automated-cv.git",
   "plugins": [
     "@semantic-release/commit-analyzer",
     [
